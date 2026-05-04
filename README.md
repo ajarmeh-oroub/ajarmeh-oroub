@@ -58,7 +58,7 @@ Full-stack e-commerce backend with product catalogue, cart, order processing, an
 
 <p align="left">
   <img src="https://streak-stats.demolab.com?user=ajarmeh-oroub&theme=default&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&ring=1D4ED8&fire=1D4ED8&currStreakLabel=1A1A2E" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajarmeh-oroub&layout=compact&hide_border=true&title_color=1A1A2E&text_color=3D3D3D&bg_color=ffffff&langs_count=8&cache_seconds=1800" height="160" />
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,laravel,php,angular,vue,react,ts,mysql,docker,git,postman" />
 </p>
 
 ---
